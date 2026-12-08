@@ -103,6 +103,7 @@
             btnAdd.TabIndex = 6;
             btnAdd.Text = "Добавить поезд";
             btnAdd.UseVisualStyleBackColor = true;
+            btnAdd.Click += btnAdd_Click;
             // 
             // btnSortByNumber
             // 
@@ -112,6 +113,7 @@
             btnSortByNumber.TabIndex = 7;
             btnSortByNumber.Text = "Сортировать по номер";
             btnSortByNumber.UseVisualStyleBackColor = true;
+            btnSortByNumber.Click += btnSortByNumber_Click;
             // 
             // btnSortByDestination
             // 
@@ -121,6 +123,7 @@
             btnSortByDestination.TabIndex = 8;
             btnSortByDestination.Text = "Сортировать по направлению";
             btnSortByDestination.UseVisualStyleBackColor = true;
+            btnSortByDestination.Click += btnSortByDestination_Click;
             // 
             // btnSearch
             // 
@@ -130,6 +133,7 @@
             btnSearch.TabIndex = 9;
             btnSearch.Text = "Найти по номеру";
             btnSearch.UseVisualStyleBackColor = true;
+            btnSearch.Click += btnSearch_Click;
             // 
             // btnSave
             // 
@@ -139,6 +143,7 @@
             btnSave.TabIndex = 10;
             btnSave.Text = "Сохранить в файл";
             btnSave.UseVisualStyleBackColor = true;
+            btnSave.Click += btnSave_Click;
             // 
             // btnLoad
             // 
@@ -148,6 +153,7 @@
             btnLoad.TabIndex = 11;
             btnLoad.Text = "Загрузить из файла";
             btnLoad.UseVisualStyleBackColor = true;
+            btnLoad.Click += btnLoad_Click;
             // 
             // btnClear
             // 
@@ -157,6 +163,7 @@
             btnClear.TabIndex = 12;
             btnClear.Text = "Очистить список";
             btnClear.UseVisualStyleBackColor = true;
+            btnClear.Click += btnClear_Click;
             // 
             // label4
             // 
